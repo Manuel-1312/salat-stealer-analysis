@@ -2,12 +2,12 @@ title: Salat Stealer loader drop and self-relocation
 id: 89f0a30b-3a3c-4125-8bec-693f7f70f066
 status: experimental
 description: Loader drops a hidden agent into %APPDATA% and the payload self-relocates to a Steam typosquat in %LOCALAPPDATA%\Temp.
-author: eva420
+author: Manuel-1312
 date: 2026-10-22
 modified: 2026-12-25
 license: CC0-1.0
 references:
-  - https://github.com/eva420/salat-stealer-analysis
+  - https://github.com/Manuel-1312/salat-stealer-analysis
 tags:
   - attack.stealth
   - attack.t1036.005 
