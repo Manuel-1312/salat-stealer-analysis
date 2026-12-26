@@ -3,9 +3,9 @@ rule SalatStealer_key_and_markers
 {
     meta:
         description = "Salat Stealer: embedded ChaCha20-Poly1305 key and runtime strings"
-        author      = "eva420"
+        author      = "Manuel-1312"
         tlp         = "CLEAR"
-        reference   = "https://github.com/eva420/salat-stealer-analysis"
+        reference   = "https://github.com/Manuel-1312/salat-stealer-analysis"
     strings:
         // 32-byte ChaCha20-Poly1305 key, reused for the embedded + update payloads
         $key = { f2 22 22 79 25 25 3d 5b 82 7a 36 34 44 72 8c 66

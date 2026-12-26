@@ -6,7 +6,7 @@ salat-stealer-analysis - reverse-engineering of an active Go MaaS infostealer, w
 
 # Salat Stealer — Reverse-Engineering an Active Go-Based MaaS Infostealer
 
-**Author:** eva420 · **Classification:** TLP:CLEAR (IOCs safe to share) · **Type:** Independent malware analysis / threat research
+**Author:** Manuel-1312 · **Classification:** TLP:CLEAR (IOCs safe to share) · **Type:** Independent malware analysis / threat research
 
 [![TLP:CLEAR](https://img.shields.io/badge/TLP-CLEAR-1F2630?style=flat-square&labelColor=0A0E14)](https://www.first.org/tlp/)
 [![IOCs: iocs.csv](https://img.shields.io/badge/IOCs-iocs.csv-1F2630?style=flat-square&labelColor=0A0E14)](./iocs.csv)
@@ -282,10 +282,10 @@ Defanged. See [`iocs.csv`](./iocs.csv) for the machine-readable list (CC0, inges
 - **`iocs.csv` and the Sigma/YARA rules in `rules/`:** [CC0 1.0](./LICENSES/CC0-1.0.txt): public domain, so defenders can ingest them with zero friction.
 
 ## Reporting & corrections
-Errors, stale IOCs and new sightings: [open an issue](https://github.com/eva420/salat-stealer-analysis/issues/new/choose) or a pull request. For anything sensitive, see [`SECURITY.md`](./SECURITY.md).
+Errors, stale IOCs and new sightings: [open an issue](https://github.com/Manuel-1312/salat-stealer-analysis/issues/new/choose) or a pull request. For anything sensitive, see [`SECURITY.md`](./SECURITY.md).
 
 ---
 
-*Written up by **eva420**. Independent research, shared at TLP:CLEAR for the defensive community.*
+*Written up by **Manuel-1312**. Independent research, shared at TLP:CLEAR for the defensive community.*
 
 <sub>NO-DO · Murcia · 2026 · 35 chunks, one key, 12,570,624 bytes out</sub>
